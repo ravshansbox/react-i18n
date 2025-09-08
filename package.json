@@ -1,0 +1,46 @@
+{
+  "name": "@ravshansbox/react-i18n",
+  "version": "0.6.2",
+  "description": "A minimal, type-safe React i18n library with zero dependencies",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc --project tsconfig.build.json",
+    "prepublishOnly": "npm run build",
+    "test": "vitest"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "react",
+    "i18n",
+    "internationalization",
+    "typescript",
+    "type-safe",
+    "minimal"
+  ],
+  "author": "Ravshan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ravshansbox/react-i18n.git"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.8.0",
+    "@testing-library/react": "^16.3.0",
+    "@types/jsdom": "^21.1.7",
+    "@types/react": "^18.0.0",
+    "@vitest/coverage-v8": "^3.2.4",
+    "@vitest/ui": "^3.2.4",
+    "jsdom": "^27.0.0",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  }
+}
